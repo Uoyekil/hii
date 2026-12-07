@@ -42,9 +42,9 @@ foldedSheet.addEventListener('click',async()=>{
 });
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 const letterPages=[
-  `<p class="paper-date">A DAY TO REMEMBER</p><h2>亲爱的你：</h2><p>这里会放下那些想认真保存的话。</p><p>不必急着读完。就像旧信一样，慢慢展开，慢慢读。</p><p>愿每一次翻页，都能把那一天轻轻带回来。</p><p class="paper-sign">一直珍藏着<br><span>— 你的某个人</span></p>`,
-  `<p class="paper-date">A SMALL MEMORY</p><h2>我想记得的事：</h2><p>那些看似平常的片刻，后来都变成了很珍贵的收藏。</p><p>一阵风、一段路、一句没说完的话。</p><p>它们不需要多么盛大，只要曾经真实地发生过，就值得被好好保存。</p><p class="paper-sign">写于某个安静的夜晚</p>`,
-  `<p class="paper-date">UNTIL WE MEET AGAIN</p><h2>最后一页：</h2><p>如果有一天我们再次翻开这封信，希望仍能记得此刻的心情。</p><p>时间会往前走，而这里会替我们留住一点点从前。</p><p class="paper-sign">珍重<br><span>— 141</span></p>`
+  `<p class="paper-date">A DAY TO REMEMBER</p><h2>To 亲爱的小缕缕缕缕缕：</h2><p>用手打出来的信怎么不算手写信呢（目移*。</p><p>主要是我想repo手写信没办法预制，想给宝宝的话就只能这样了😢而且我写字丑丑的，除了装忧郁也写不出别的东西。这样的话还可以加一些小巧思😉小蛋糕是因为生日！虽然不确定是不是今天，然后歌曲是我想分享给你和西米露露的，其他的差不多就这样啦。</p><p>哦对，说在前面，我基本是梦到哪说哪，所以可能会有点看不懂？这样的话看祝福就可以|･ω･｀)</p><p class="paper-sign">翻下一页继续看 →</p>`,
+  `<p class="paper-date">ABOUT TODAY · 02</p><h2>然后我先夸夸！</h2><p>宝宝真的超级超级帅！很用心的COS，就像Simon真的站在我面前一样🥺超大只，非常有安全感的体型差。(/ω＼)还香香的，但是感觉这个香水在我身上跟在宝宝身上的味道不一样是怎么回事*</p><p>我一直在傻笑qwq然后行程也没有安排，希望小宝宝不会觉得无聊呀呀呀，然后照片可以下次多拍点，我要努力进化成不怕镜头版。居然已经开始想下次了吗*😈</p><p class="paper-sign">继续翻下一页 →</p>`,
+  `<p class="paper-date">ALWAYS & FOREVER · 03</p><h2>一点点碎碎念 🥺🤲🏻🖤</h2><p>宝宝特别温柔特别有耐心，超级超级真诚！一直在夸我🥹(害羞.jpg）因为我想哭还一直抱抱…💧陪了我那么久，现在还在戒断中🤲🏻💧</p><p>真的感觉自己很幸运…因为没什么固定深入具体的属性所以一直都是单机人，在什么圈子都像老年人一样（悲。去年想过约委托，因为没有合适的老师所以就放弃了……今年再想起来的时候就刚好碰到宝宝，幸运的拥有了一次超幸福委托体验。</p><p class="paper-sign">最后希望Simon Reilly和你都能一直幸福…<br><span>From 某个很开心的人</span></p>`
 ];let pageNo=0;function renderLetter(){document.querySelector('#paperContent').innerHTML=letterPages[pageNo];document.querySelector('#pageCount').textContent=`0${pageNo+1} / 03`;document.querySelector('#prevPage').disabled=pageNo===0;document.querySelector('#nextPage').disabled=pageNo===2;}
 document.querySelector('#prevPage').addEventListener('click',()=>{pageNo=Math.max(0,pageNo-1);renderLetter()});document.querySelector('#nextPage').addEventListener('click',()=>{pageNo=Math.min(2,pageNo+1);renderLetter()});renderLetter();
 // PHOTO WALL REBUILD — independent of page-load timing and mobile canvas quirks.
@@ -310,4 +310,3 @@ document.querySelector('#cakePlay').addEventListener('click',async()=>{
 });
 window.addEventListener('pagehide',stopMelody);
 // Player controls are UI-only until the owner supplies an audio file.
-
